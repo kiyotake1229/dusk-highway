@@ -120,10 +120,10 @@ Homebrewが無い場合は https://www.blender.org/download/ から直接どう�
 その場合はローカルサーバ経由で確認してください。
 
 ```bash
-python3 -m http.server 8765
+python3 -m http.server 8767
 ```
 
-http://localhost:8765/index.html を開きます。
+http://localhost:8767/index.html を開きます。
 
 ## 車以外を差し替えたい場合
 
