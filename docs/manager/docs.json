@@ -1,8 +1,18 @@
 {
-  "next_no": 2,
-  "total": 1,
-  "generated_at": "2026-12-08T14:18:37.648195",
+  "next_no": 3,
+  "total": 2,
+  "generated_at": "2026-12-23T00:50:19.022229",
   "documents": [
+    {
+      "no": 2,
+      "date": "2026-12-23",
+      "type": "BUG",
+      "category": "PWA",
+      "title": "ほかのアプリの控えを消していた不具合",
+      "filename": "20261223_BUG_0002_PWA_ほかのアプリの控えを消していた不具合.md",
+      "extension": "md",
+      "summary": "「Dusk Highway」の Service Worker（`sw.js`）は、有効になる時に「今の名前以外の控え（キャッシュ）を全部消す」作りだった。ブラウザの控え（Cache Storage）は、公開先（`https://kiyotake1229.github.io`）ごとに1つで、フォルダ（`/dusk-highway/`）ごとには分かれない。そのため、Dusk Highwayを初めて開い"
+    },
     {
       "no": 1,
       "date": "2026-09-15",
